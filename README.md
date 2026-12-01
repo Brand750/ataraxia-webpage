@@ -1,4 +1,30 @@
-# ataraxia-webpage
+# Ataraxia
+
+**An iPhone survivor-like by Gamekanya Studio.** Collect elemental orbs, chain them into a sum, and call down air strikes.
+
+🌐 **[Website](https://brand750.github.io/ataraxia-webpage/)** (with a playable "Try a chain" demo) · 📱 App Store: coming soon <!-- TODO: replace with [App Store](https://apps.apple.com/...) --> <!-- · 🎥 TODO: [Gameplay video](https://youtube.com/...) -->
+
+<p>
+  <img src="assets/img/shot-title.webp" alt="Title screen" width="24%">
+  <img src="assets/img/shot-chain.webp" alt="Chaining orbs" width="24%">
+  <img src="assets/img/shot-boss.webp" alt="Boss fight" width="24%">
+  <img src="assets/img/shot-meltdown.webp" alt="Meltdown" width="24%">
+</p>
+
+The game's source code is private. This repo holds its public website.
+
+### My role
+<!-- TODO: 2-3 bullets on what you did, e.g.
+- Gameplay programming: orb chaining and strike system
+- Built this website, including the "Try a chain" demo
+-->
+
+### Team
+<!-- TODO: names + roles, e.g. Name (Programming), Name (Art) -->
+
+---
+
+## About this repo
 
 Website for Ataraxia, the iPhone game, served by GitHub Pages. Plain HTML and CSS, no build step.
 
