@@ -179,6 +179,15 @@ p { margin: 0 0 1em; }
 }
 .store[aria-disabled="true"] { background: var(--slate); color: var(--text); cursor: default; }
 
+/* Official Apple badge: keep unmodified, min 40px tall, clear space around it */
+.store-badge {
+  display: inline-block;
+  margin-top: 1.6rem;
+  line-height: 0;
+}
+.store-badge img { display: block; width: 180px; height: auto; }
+.store-badge:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
 .ship {
   position: absolute;
   top: 0.5rem;
